@@ -62,7 +62,7 @@ jobs:
           protocol: ftp
           
           # Diretório destino no servidor (Geralmente public_html na Locaweb. Mantenha a barra no final!)
-          server-dir: /public_html/
+          server-dir: /public_html/producao/
           
           # NOME PERSONALIZADO PARA O ARQUIVO DE ESTADO
           state-name: .estado-deploy-producao.json
@@ -119,7 +119,7 @@ jobs:
           protocol: ftp
           
           # Diretório destino no servidor (Geralmente public_html na Locaweb. Mantenha a barra no final!)
-          server-dir: /public_html/
+          server-dir: /public_html/homologacao/
           
           # NOME PERSONALIZADO PARA O ARQUIVO DE ESTADO
           state-name: .estado-deploy-homologacao.json
